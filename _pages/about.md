@@ -27,6 +27,15 @@ My CV can be found [here.](https://jaewoo97.github.io/assets/Jaewoo_Jeong_CV_260
 <h2 class="section-title">Publications</h2>
 
 <div class="pub">
+  <div class="pub__thumb"><img src="/images/humanadapter_teaser.png" alt="Human-Adapter teaser"></div>
+  <div class="pub__body">
+    <div class="pub__title">Human-Adapter: Predicting Human Motion in Navigation World Models</div>
+    <div class="pub__authors"><b>Jaewoo Jeong</b>, Giwon Lee, Jinnyeong Yang, Yoonjin Yoon, Kuk-Jin Yoon</div>
+    <div class="pub__meta"><span class="pub__venue pub__venue--soon">Coming soon!</span></div>
+  </div>
+</div>
+
+<div class="pub">
   <div class="pub__thumb"><img src="/images/reup_teaser.png" alt="ReUP teaser"></div>
   <div class="pub__body">
     <div class="pub__title">ReUP: Retrieval-Augmented Understanding and Prediction of Human Behaviour from Sparse Egocentric Signals</div>

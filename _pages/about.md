@@ -45,7 +45,7 @@ My CV can be found [here.](https://jaewoo97.github.io/assets/Jaewoo_Jeong_CV_260
 </div>
 
 <div class="pub">
-  <div class="pub__thumb"><img src="/images/tpvideo_teaser.png" alt="EgoComp teaser"></div>
+  <div class="pub__thumb"><img src="/images/egocomp_teaser.png" alt="EgoComp teaser"></div>
   <div class="pub__body">
     <div class="pub__title">EgoComp: Behavior-Guided Complementary Token Selection for Efficient Egocentric Video Understanding</div>
     <div class="pub__authors"><b>Jaewoo Jeong*</b>, Minseok Kim*, Yujin Bae*, Kuk-Jin Yoon</div>

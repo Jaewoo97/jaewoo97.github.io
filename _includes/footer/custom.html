@@ -1,3 +1,29 @@
 <!-- start custom footer snippets -->
 <a href="/sitemap/">Sitemap</a>
+<script>
+  // Click a publication thumbnail to view it full-size; click or Esc to close.
+  (function () {
+    function close(box) { if (box && box.parentNode) box.parentNode.removeChild(box); document.removeEventListener('keydown', onKey); }
+    function onKey(e) { if (e.key === 'Escape') close(document.querySelector('.thumb-lightbox')); }
+    document.addEventListener('click', function (e) {
+      var t = e.target.closest && e.target.closest('.pub__thumb img, .pub__thumb video');
+      if (!t) return;
+      var box = document.createElement('div');
+      box.className = 'thumb-lightbox';
+      var el;
+      if (t.tagName === 'VIDEO') {
+        el = document.createElement('video');
+        el.src = t.currentSrc || t.src; el.poster = t.poster;
+        el.autoplay = el.loop = el.muted = el.playsInline = true;
+      } else {
+        el = document.createElement('img');
+        el.src = t.getAttribute('data-full') || t.currentSrc || t.src; el.alt = t.alt;
+      }
+      box.appendChild(el);
+      box.addEventListener('click', function () { close(box); });
+      document.body.appendChild(box);
+      document.addEventListener('keydown', onKey);
+    });
+  })();
+</script>
 <!-- end custom footer snippets -->

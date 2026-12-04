@@ -178,6 +178,31 @@ body {
   display: block;
 }
 
+.pub__thumb img,
+.pub__thumb video { cursor: zoom-in; }
+
+/* click-to-enlarge for publication thumbnails */
+.thumb-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3vmin;
+  background: rgba(16, 24, 40, .82);
+  cursor: zoom-out;
+}
+.thumb-lightbox img,
+.thumb-lightbox video {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  background: #fff;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, .35);
+}
+
 .pub__body { flex: 1 1 auto; min-width: 0; }
 
 .pub__title {

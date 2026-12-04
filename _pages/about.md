@@ -58,7 +58,7 @@ My CV can be found [here.](https://jaewoo97.github.io/assets/Jaewoo_Jeong_CV_260
   <div class="pub__body">
     <div class="pub__title">Self-Progress Shortcuts in VLAs for Human&ndash;Robot Collaboration</div>
     <div class="pub__authors">Youngjin Park, Taewon Seo, Jaeyoung Choi, Myeonggeun Park, Hoyong Kwon, <b>Jaewoo Jeong</b>, Youngho Yoon, Daehee Park</div>
-    <div class="pub__meta"><span class="pub__venue">Preprint</span></div>
+    <div class="pub__meta"><span class="pub__venue pub__venue--soon">Coming soon!</span></div>
     <div class="pub__links">
       <a href="https://openreview.net/pdf?id=mHpBcwom58"><i class="fa-solid fa-file-lines"></i>Paper</a>
     </div>

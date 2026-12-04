@@ -166,7 +166,8 @@ body {
   flex: 0 0 340px;
   width: 340px;
 }
-.pub__thumb img {
+.pub__thumb img,
+.pub__thumb video {
   width: 100%;
   height: auto;
   max-height: 340px;
@@ -366,6 +367,7 @@ body {
 @media (max-width: 700px) {
   .pub { flex-direction: column; align-items: stretch; gap: .9rem; }
   .pub__thumb { flex-basis: auto; width: 100%; }
-  .pub__thumb img { max-height: 460px; }
+  .pub__thumb img,
+  .pub__thumb video { max-height: 460px; }
   .projects__title { flex-basis: 100%; }
 }

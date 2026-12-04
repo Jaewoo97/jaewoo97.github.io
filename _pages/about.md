@@ -27,7 +27,7 @@ My CV can be found [here.](https://jaewoo97.github.io/assets/Jaewoo_Jeong_CV_260
 <h2 class="section-title">Publications</h2>
 
 <div class="pub">
-  <div class="pub__thumb"><img src="/images/humanadapter_teaser.png" alt="Human-Adapter teaser"></div>
+  <div class="pub__thumb"><video src="/images/humanadapter_teaser.mp4" poster="/images/humanadapter_teaser.jpg" autoplay loop muted playsinline aria-label="Human-Adapter qualitative results: RAE-NWM and Cosmos3-Edge with and without Human-Adapter"></video></div>
   <div class="pub__body">
     <div class="pub__title">Human-Adapter: Predicting Human Motion in Navigation World Models</div>
     <div class="pub__authors"><b>Jaewoo Jeong</b>, Giwon Lee, Jinnyeong Yang, Yoonjin Yoon, Kuk-Jin Yoon</div>

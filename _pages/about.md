@@ -36,6 +36,18 @@ My CV can be found [here.](https://jaewoo97.github.io/assets/Jaewoo_Jeong_CV_260
 </div>
 
 <div class="pub">
+  <div class="pub__thumb"><img src="/images/rsvp_teaser.png" data-full="/images/rsvp_full.png" alt="Self-Progress Shortcuts teaser"></div>
+  <div class="pub__body">
+    <div class="pub__title">Self-Progress Shortcuts in VLAs for Human&ndash;Robot Collaboration</div>
+    <div class="pub__authors">Youngjin Park, Taewon Seo, Jaeyoung Choi, Myeonggeun Park, Hoyong Kwon, <b>Jaewoo Jeong</b>, Youngho Yoon, Daehee Park</div>
+    <div class="pub__meta"><span class="pub__venue pub__venue--soon">Coming soon!</span></div>
+    <div class="pub__links">
+      <a href="https://openreview.net/pdf?id=mHpBcwom58"><i class="fa-solid fa-file-lines"></i>Paper</a>
+    </div>
+  </div>
+</div>
+
+<div class="pub">
   <div class="pub__thumb"><img src="/images/reup_teaser.png" alt="ReUP teaser"></div>
   <div class="pub__body">
     <div class="pub__title">ReUP: Retrieval-Augmented Understanding and Prediction of Human Behaviour from Sparse Egocentric Signals</div>
@@ -50,18 +62,6 @@ My CV can be found [here.](https://jaewoo97.github.io/assets/Jaewoo_Jeong_CV_260
     <div class="pub__title">EgoComp: Behavior-Guided Complementary Token Selection for Efficient Egocentric Video Understanding</div>
     <div class="pub__authors"><b>Jaewoo Jeong*</b>, Minseok Kim*, Yujin Bae*, Kuk-Jin Yoon</div>
     <div class="pub__meta"><span class="pub__venue pub__venue--soon">Coming soon!</span></div>
-  </div>
-</div>
-
-<div class="pub">
-  <div class="pub__thumb"><img src="/images/rsvp_teaser.png" data-full="/images/rsvp_full.png" alt="Self-Progress Shortcuts teaser"></div>
-  <div class="pub__body">
-    <div class="pub__title">Self-Progress Shortcuts in VLAs for Human&ndash;Robot Collaboration</div>
-    <div class="pub__authors">Youngjin Park, Taewon Seo, Jaeyoung Choi, Myeonggeun Park, Hoyong Kwon, <b>Jaewoo Jeong</b>, Youngho Yoon, Daehee Park</div>
-    <div class="pub__meta"><span class="pub__venue pub__venue--soon">Coming soon!</span></div>
-    <div class="pub__links">
-      <a href="https://openreview.net/pdf?id=mHpBcwom58"><i class="fa-solid fa-file-lines"></i>Paper</a>
-    </div>
   </div>
 </div>
 
